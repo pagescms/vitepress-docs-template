@@ -3,8 +3,6 @@ title: Spend a day by the lake
 description: A quiet place for a picnic and a sketchbook.
 ---
 
-# Spend a day by the lake
-
 A quiet place for a picnic and a sketchbook.
 
 ![The lake and the surrounding hills](/images/lake.jpg)

@@ -3,8 +3,6 @@ title: Follow the forest path
 description: A short loop through the woods.
 ---
 
-# Follow the forest path
-
 A short loop through the woods.
 
 ![A path between trees](/images/forest.jpg)

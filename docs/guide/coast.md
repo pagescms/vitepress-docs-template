@@ -3,8 +3,6 @@ title: Walk the coast
 description: A morning route along the cliffs.
 ---
 
-# Walk the coast
-
 A morning route along the cliffs.
 
 ![The rocky coast at sunrise](/images/coast.jpg)
