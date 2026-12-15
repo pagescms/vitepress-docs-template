@@ -25,7 +25,7 @@ Open [localhost:5173](http://localhost:5173/). Pull the latest commit after savi
 - [`docs/guide/`](docs/guide/) contains the editable guides.
 - [`docs/public/images/`](docs/public/images/) stores images. Use the media library to upload a file and insert its public URL in the Markdown body.
 
-`docs/.vitepress/config.mjs` builds the sidebar from guide filenames. Use Markdown source to keep custom containers intact. Update `docs/index.md` to feature a new guide on the homepage.
+Set **Title** once. The build uses it for the page heading, sidebar and homepage. Start sections at `##`. The filename sets the URL. Use Markdown source to keep custom containers intact.
 
 ## Build and deploy
 
