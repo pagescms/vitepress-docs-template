@@ -1,0 +1,13 @@
+media:
+  input: docs/public/images
+  output: /images
+content:
+  - name: guides
+    label: Guides
+    type: collection
+    path: docs/guide
+    filename: '{primary}.md'
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: description, type: text }
+      - { name: body, type: code, options: { format: markdown } }
